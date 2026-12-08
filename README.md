@@ -1,0 +1,2 @@
+# mening-oyinim
+tovuq oynash
